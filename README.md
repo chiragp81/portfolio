@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal portfolio of Chirag Prajapati, Angular developer. Live at https://chiragp81.github.io/portfolio/
+Personal portfolio of Chirag Prajapati, Angular developer. Live at https://chiragp81.github.io/
 
 Built with Angular 18: standalone components, Signals, the built-in control flow and OnPush change detection. No UI library; the styling is plain CSS with design tokens for the light and dark themes.
 

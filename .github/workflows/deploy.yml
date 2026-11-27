@@ -24,8 +24,7 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      # The site is served from /portfolio/, so asset links need that base path.
-      - run: npm run build -- --base-href /portfolio/
+      - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/portfolio/browser
