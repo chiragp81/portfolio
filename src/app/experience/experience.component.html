@@ -1,0 +1,26 @@
+<section id="experience">
+  <div class="wrap">
+    <div class="head" appReveal>
+      <div>
+        <span class="mono">02 / Experience</span>
+        <h2>Where I've worked.</h2>
+      </div>
+    </div>
+
+    <div class="xp">
+      @for (job of jobs; track job.period) {
+        <div class="xp-row" appReveal>
+          <span class="mono">{{ job.period }}</span>
+          <div>
+            <h3>{{ job.title }}<small>{{ job.company }}</small></h3>
+            <ul>
+              @for (point of job.points; track point.text) {
+                <li>@if (point.lead) {<b>{{ point.lead }}</b>} {{ point.text }}</li>
+              }
+            </ul>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

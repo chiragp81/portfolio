@@ -1,0 +1,12 @@
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="mono" appReveal>04 / Contact</span>
+    <h2 appReveal>Let's <span class="grad">talk.</span></h2>
+    <a class="mail" appReveal [href]="'mailto:' + profile.email">{{ profile.email }}</a>
+    <div class="actions" appReveal>
+      <button class="btn" type="button" (click)="copyEmail()">{{ copyLabel() }}</button>
+      <a class="btn" [href]="profile.phoneHref">{{ profile.phone }}</a>
+      <a class="btn primary" [href]="profile.resume" [attr.download]="profile.resumeFileName">Download resume</a>
+    </div>
+  </div>
+</section>

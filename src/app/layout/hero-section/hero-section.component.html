@@ -1,0 +1,51 @@
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="dot"></span>{{ hero.status }} · {{ profile.location }}</span>
+      <h1>
+        @for (line of hero.lines; track line) {
+          <span class="line"><span>{{ line }}</span></span>
+        }
+        <span class="line"><span class="grad">{{ hero.accentLine }}</span></span>
+      </h1>
+      <p class="lede">
+        <b>4+ years</b> building Angular products: a booking widget embedded by <b>hundreds of businesses</b>,
+        a museum ticketing platform and a real-time attendance system.
+      </p>
+      <div class="actions">
+        <a class="btn primary" [href]="'mailto:' + profile.email">Email me <app-icon name="arrow" [size]="16" class="arrow" /></a>
+        <a class="btn" [href]="profile.resume" [attr.download]="profile.resumeFileName">Download resume <app-icon name="download" [size]="16" /></a>
+        <a class="btn" [href]="profile.linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="portrait" appReveal>
+      <div class="frame"><img [src]="profile.photo" [alt]="profile.name" width="480" height="480" /></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats" appReveal>
+      @for (stat of stats; track stat.label) {
+        <div class="stat">
+          <b>
+            @if (stat.count !== undefined) {
+              {{ stat.prefix }}<span [appCountUp]="stat.count" [countFrom]="stat.from ?? 0"></span>{{ stat.suffix }}
+            } @else {
+              {{ stat.text }}
+            }
+          </b>
+          <span>{{ stat.label }}</span>
+        </div>
+      }
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div>
+    @for (item of marquee; track $index) {
+      <span>{{ item }}</span>
+    }
+  </div>
+</div>

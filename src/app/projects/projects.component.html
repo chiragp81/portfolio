@@ -1,0 +1,45 @@
+<section id="work">
+  <div class="wrap">
+    <div class="head" appReveal>
+      <div>
+        <span class="mono">01 / Selected work</span>
+        <h2>Things I built.</h2>
+      </div>
+      <p>Client products and my own projects, described at the level I can share publicly.</p>
+    </div>
+
+    <div class="bento">
+      <article class="tile t1" appReveal appSpotlight>
+        <div>
+          <span class="num">01 · {{ featured.label }}</span>
+          <h3>{{ featured.title }}</h3>
+          @for (p of featured.paragraphs; track p.text) {
+            <p>@if (p.lead) {<b>{{ p.lead }}</b>} {{ p.text }}</p>
+          }
+          <div class="tags">
+            @for (item of featured.tech; track item) {
+              <span>{{ item }}</span>
+            }
+          </div>
+        </div>
+        <app-art [kind]="featured.art" />
+      </article>
+
+      @for (project of others; track project.title; let i = $index) {
+        <article class="tile t2" [appReveal]="(i + 1) * 0.06 + 's'" appSpotlight>
+          <app-art [kind]="project.art" />
+          <span class="num">0{{ i + 2 }} · {{ project.label }}</span>
+          <h3>{{ project.title }}</h3>
+          @for (p of project.paragraphs; track p.text) {
+            <p>@if (p.lead) {<b>{{ p.lead }}</b>} {{ p.text }}</p>
+          }
+          <div class="tags">
+            @for (item of project.tech; track item) {
+              <span>{{ item }}</span>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

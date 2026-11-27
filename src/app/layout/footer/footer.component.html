@@ -1,0 +1,10 @@
+<div class="wrap">
+  <footer>
+    <span>© {{ year }} {{ profile.name }} · Built with Angular</span>
+    <div>
+      @for (link of links; track link.href) {
+        <a [href]="link.href" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
+      }
+    </div>
+  </footer>
+</div>
