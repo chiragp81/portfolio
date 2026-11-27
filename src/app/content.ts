@@ -12,7 +12,7 @@ export const profile = {
   medium: 'https://medium.com/@chirag-p',
   resume: 'resume.pdf',
   resumeFileName: 'Chirag_Prajapati_Resume.pdf',
-  photo: 'images/chirag-480.jpg',
+  photo: 'images/chirag-480.webp',
 };
 
 export const hero = {

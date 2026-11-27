@@ -26,6 +26,8 @@ jobs:
       - run: npm ci
       # The site is served from /portfolio/, so asset links need that base path.
       - run: npm run build -- --base-href /portfolio/
+      # Unknown addresses under /portfolio/ show the site instead of GitHub's error page.
+      - run: cp dist/portfolio/browser/index.html dist/portfolio/browser/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/portfolio/browser

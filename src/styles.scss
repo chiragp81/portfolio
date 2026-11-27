@@ -20,10 +20,10 @@ a { color: inherit; text-decoration: none; }
 
 /* ---- atmosphere ---- */
 .aurora { position: fixed; inset: 0; z-index: -2; overflow: hidden; pointer-events: none; }
-.aurora i { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .55; animation: drift 22s ease-in-out infinite alternate; }
-.aurora i:nth-child(1) { width: 46vw; height: 46vw; left: -12vw; top: -14vw; background: radial-gradient(circle, var(--o1), transparent 65%); }
-.aurora i:nth-child(2) { width: 38vw; height: 38vw; right: -10vw; top: 8vh; background: radial-gradient(circle, var(--o3), transparent 65%); opacity: .32; animation-duration: 28s; animation-delay: -6s; }
-.aurora i:nth-child(3) { width: 30vw; height: 30vw; left: 38vw; top: 62vh; background: radial-gradient(circle, var(--o2), transparent 65%); opacity: .18; animation-duration: 34s; }
+.aurora i { position: absolute; border-radius: 50%; opacity: .5; will-change: transform; animation: drift 22s ease-in-out infinite alternate; }
+.aurora i:nth-child(1) { width: 46vw; height: 46vw; left: -12vw; top: -14vw; background: radial-gradient(closest-side, var(--o1), transparent); }
+.aurora i:nth-child(2) { width: 38vw; height: 38vw; right: -10vw; top: 8vh; background: radial-gradient(closest-side, var(--o3), transparent); opacity: .3; animation-duration: 28s; animation-delay: -6s; }
+.aurora i:nth-child(3) { width: 30vw; height: 30vw; left: 38vw; top: 62vh; background: radial-gradient(closest-side, var(--o2), transparent); opacity: .16; animation-duration: 34s; }
 :root:not(.dark) .aurora i { opacity: .28; }
 @keyframes drift { to { transform: translate3d(6vw, 5vh, 0) scale(1.15); } }
 .grid-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none;
@@ -67,7 +67,7 @@ nav.bar .cta:hover { background: var(--o1); color: #fff; }
 @property --a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
 @keyframes spin { to { --a: 360deg; } }
 .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; border-radius: 27px; display: block; filter: saturate(.92) contrast(1.04); }
-.portrait::after { content: ""; position: absolute; inset: 12% -8% -8% 12%; z-index: -1; border-radius: 40px; background: var(--o1); filter: blur(70px); opacity: .35; }
+.portrait::after { content: ""; position: absolute; inset: -18%; z-index: -1; background: radial-gradient(closest-side, var(--o1), transparent); opacity: .4; }
 
 /* ---- stats ---- */
 .stats { display: grid; grid-template-columns: repeat(2, 1fr); border-block: 1px solid var(--line); margin-top: 56px; }
@@ -81,7 +81,7 @@ nav.bar .cta:hover { background: var(--o1); color: #fff; }
 /* ---- marquee ---- */
 .marquee { overflow: hidden; padding: 26px 0; mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent); }
 .marquee div { display: flex; gap: 46px; width: max-content; animation: slide 36s linear infinite; }
-.marquee span { font: 600 clamp(20px, 2.4vw, 30px) "Space Grotesk"; color: var(--sub); opacity: .55; white-space: nowrap; }
+.marquee span { font: 600 clamp(20px, 2.4vw, 30px) "Space Grotesk"; color: var(--sub); opacity: .75; white-space: nowrap; }
 .marquee span::after { content: "✦"; margin-left: 46px; color: var(--o1); font-size: .6em; vertical-align: middle; }
 @keyframes slide { to { transform: translateX(-50%); } }
 
