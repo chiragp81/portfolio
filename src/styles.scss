@@ -44,8 +44,8 @@ nav.bar .cta:hover { background: var(--o1); color: #fff; }
 .hero { padding: 116px 0 60px; position: relative; }
 .hero-grid { display: grid; gap: 48px; align-items: center; grid-template-columns: 1fr; }
 @media (min-width: 960px) { .hero-grid { grid-template-columns: 1.35fr .65fr; } }
-.pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-size: 13px; font-weight: 500; }
-.dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #35d07f; }
+.pill { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px 7px 10px; border: 1px solid var(--line); border-radius: 18px; line-height: 1.35; background: var(--card); font-size: 13px; font-weight: 500; }
+.dot { position: relative; flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: #35d07f; }
 .dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #35d07f; opacity: .6; animation: pulse 2s ease-out infinite; }
 @keyframes pulse { 70%, 100% { transform: scale(3); opacity: 0; } }
 .hero h1 { font-size: clamp(38px, 5.2vw, 68px); font-weight: 700; margin: 22px 0 0; }

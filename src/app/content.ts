@@ -16,7 +16,7 @@ export const profile = {
 };
 
 export const hero = {
-  status: 'Open to new roles',
+  status: 'Open to roles in Pune, Bengaluru, Hyderabad, Mumbai or remote',
   lines: ['Angular developer.', 'I build features'],
   accentLine: 'businesses run on.',
 };
